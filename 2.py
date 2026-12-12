@@ -1,7 +1,23 @@
-yil = int(input("yilni kitring:   "))
 
-if (yil % 4 == 0 and yil % 100 != 0) or yil % 400 == 0:
-    print("kasbiy yil")
+talabalar = [("Ali", 55), ("Vali", 99), ("Aziza", 77)]
 
-else:
-    print("kasbiy mas")
+
+print("Barcha talabalar:")
+for ism, ball in talabalar:
+    print(ism, "-", ball)
+
+
+eng_yuqori = max(talabalar, key=lambda talaba: talaba[1])
+
+print("\nEng yuqori ball egasi:")
+print(eng_yuqori[0], "-", eng_yuqori[1])
+
+
+jami = 0
+
+for ism, ball in talabalar:
+    jami += ball
+
+ortacha = jami / len(talabalar)
+
+print("O'rtacha ball:", ortacha)

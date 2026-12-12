@@ -1,18 +1,11 @@
-ball = int(input("balni kirting:   "))
 
-if ball >= 90:
-    baho = 5
+nuqta = tuple(map(float, input("x va y koordinatalarini kiriting: ").split()))
 
-elif ball >= 70:
-    baho = 4
+x, y = nuqta
 
-elif ball >= 50:
-    baho = 3
-elif ball >= 0:
-    baho = "utaolmadiz"
-    
-else:
-    baho = " bunaqa ball yuq"
+masofa = (x**2 + y**2)**0.5
 
-print(f"{baho}")
-    
+print("Nuqta:", nuqta)
+print("X koordinata:", x)
+print("Y koordinata:", y)
+print("Koordinata boshidan masofa:  ", masofa)

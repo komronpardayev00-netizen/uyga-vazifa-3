@@ -1,14 +1,8 @@
-n = int(input("Son: "))
+ls = [2,4,8,8,4,8]
 
-if n <= 1:
-    print("Tub emas")
-else:
-    tub = True
-    for i in range(2, n):
-        if n % i == 0:
-            tub = False
-            break
-    if tub:
-        print("Tub son")
-    else:
-        print("Tub emas")
+ls2 = []
+
+for element in ls:
+    if element not in ls2:
+        ls2.append(element)
+print(ls2)

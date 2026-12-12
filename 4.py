@@ -1,12 +1,12 @@
-for i in range(1, 31):
-    if i % 3 == 0 and i % 5 ==0:
-        print("fizz buzz")
+ls = [2,4,-8,8,1,8]
 
-    elif i % 3 == 0:
-        print("fizz")
+n = len(ls)
+is_sorted = False
 
-    elif i % 5 ==0:
-        print("buzz")
-
-    else:
-        print(i)
+while is_sorted == False:
+    is_sorted = True
+    for i in range(n-1):
+        if ls[i] > ls[i+1]:
+            ls[i], ls[i+1] = ls[i+1], ls[i]
+            is_sorted = False
+print(ls)
