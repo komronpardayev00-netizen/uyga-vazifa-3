@@ -1,12 +1,15 @@
-ls = [2,4,-8,8,1,8]
+s = input("gap kirting  ").lower()
 
-n = len(ls)
-is_sorted = False
+b = {"a","e","u", "i","o"}
 
-while is_sorted == False:
-    is_sorted = True
-    for i in range(n-1):
-        if ls[i] > ls[i+1]:
-            ls[i], ls[i+1] = ls[i+1], ls[i]
-            is_sorted = False
-print(ls)
+
+a= set(s)
+
+
+aa= a.intersection(b)
+
+iu =b.difference(aa)
+
+print("gapda uchraga unlilar soni", len(aa))
+print("gapda uchragan unlilar",sorted( aa))
+print("gapda ishlatilmagan unlilar", sorted(iu))

@@ -1,8 +1,11 @@
-ls = [2,4,8,8,4,8]
+royxat = [3, 1, 3, 2, 1]
 
-ls2 = []
+korilgan = set()
+natija = []
 
-for element in ls:
-    if element not in ls2:
-        ls2.append(element)
-print(ls2)
+for son in royxat:
+    if son not in korilgan:
+        korilgan.add(son)
+        natija.append(son)
+
+print(natija)  

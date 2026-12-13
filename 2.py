@@ -1,23 +1,16 @@
+s = ["ali", "mumin", "dilish", "bobur",  "akbar"]
 
-talabalar = [("Ali", 55), ("Vali", 99), ("Aziza", 77)]
+d = ["mahmud", "jasur", "dilish", "elbek", "ali"]
 
+a  = set(s)
+b = set(d)
 
-print("Barcha talabalar:")
-for ism, ball in talabalar:
-    print(ism, "-", ball)
+print(f"birinchi guruh uqvchilari {a} jami uquvchilar son esa ",len(a))
 
+print(f"ikkinch guruh uquvchilaari {b} jami uquvchilar son esa", len(b))
 
-eng_yuqori = max(talabalar, key=lambda talaba: talaba[1])
+print(a.intersection(b),"2la guruhda hamm uqiydigan bolalar")
+#union qushimchani suniy intelikdan oldim qolgani uzim ishla gan man
+barchasi = a.union(b)
+print(f"jami noyob uquvchila({len(barchasi)})", barchasi)
 
-print("\nEng yuqori ball egasi:")
-print(eng_yuqori[0], "-", eng_yuqori[1])
-
-
-jami = 0
-
-for ism, ball in talabalar:
-    jami += ball
-
-ortacha = jami / len(talabalar)
-
-print("O'rtacha ball:", ortacha)

@@ -1,15 +1,11 @@
 
-sonlar = [12, 45, 23, 67, 89, 34]
+s = input("1 gapni kirting  ").lower().split()
 
-eng_katta = sonlar[0]
-ikkinchi = sonlar[0]
+d =input("2 gapni kirting  ").lower().split()
 
-for son in sonlar:
-    if son > eng_katta:
-        ikkinchi = eng_katta
-        eng_katta = son
-    elif son > ikkinchi and son != eng_katta:
-        ikkinchi = son
+a =set(s)
+b =set(d)
 
-print("Eng katta son:", eng_katta)
-print("Ikkinchi eng katta son:", ikkinchi)
+yuq_suzlar = a.symmetric_difference(b)
+
+print(sorted(yuq_suzlar))

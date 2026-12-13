@@ -1,11 +1,26 @@
+n = int(input("nechta son kirtasiz  "))
 
-nuqta = tuple(map(float, input("x va y koordinatalarini kiriting: ").split()))
+a = []
 
-x, y = nuqta
+for i in range(n):
+    son =int(input(f"{i + 1} soni kirting  "))
+    a.append(son)
 
-masofa = (x**2 + y**2)**0.5
+if len(a) != len(set(a)):
+    print(" ha bor")
 
-print("Nuqta:", nuqta)
-print("X koordinata:", x)
-print("Y koordinata:", y)
-print("Koordinata boshidan masofa:  ", masofa)
+    tak = set()
+    tek = set()
+    for son in a:
+        if son in tek:
+            tak.add(son)
+
+        else:
+            tek.add(son)
+
+    print(tak)
+    
+            
+            
+else:
+    print("takrollangan son yuq")
