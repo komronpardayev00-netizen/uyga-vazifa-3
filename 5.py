@@ -1,11 +1,12 @@
-royxat = [3, 1, 3, 2, 1]
+a = ["ali", "vali", "ali", "dilish"]
 
-korilgan = set()
-natija = []
+s ={}
 
-for son in royxat:
-    if son not in korilgan:
-        korilgan.add(son)
-        natija.append(son)
+for d in a:
+    if d in s:
+        s[d]+=1
 
-print(natija)  
+    else:
+        s[d]= 1
+
+print(s)

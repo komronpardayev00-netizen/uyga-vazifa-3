@@ -173,3 +173,128 @@ i =1
 # print(b.intersection(a))
 # print(a.symmetric_difference(b))
 
+n = int(input("nechta son kirtasiz  "))
+
+# a = []
+
+# for i in range(n):
+#     son =int(input(f"{i + 1} soni kirting  "))
+#     a.append(son)
+
+# if len(a) != len(set(a)):
+#     print(" ha bor")
+
+#     tak = set()
+#     tek = set()
+#     for son in a:
+#         if son in tek:
+#             tak.add(son)
+
+#         else:
+#             tek.add(son)
+
+#     print(tak)
+    
+            
+            
+# else:
+#     print("takrollangan son yuq")
+
+s = ["ali", "mumin", "dilish", "bobur",  "akbar"]
+
+# d = ["mahmud", "jasur", "dilish", "elbek", "ali"]
+
+# a  = set(s)
+# b = set(d)
+
+# print(f"birinchi guruh uqvchilari {a} jami uquvchilar son esa ",len(a))
+
+# print(f"ikkinch guruh uquvchilaari {b} jami uquvchilar son esa", len(b))
+
+# print(a.intersection(b),"2la guruhda hamm uqiydigan bolalar")
+# #union qushimchani suniy intelikdan oldim qolgani uzim ishla gan man
+# barchasi = a.union(b)
+# print(f"jami noyob uquvchila({len(barchasi)})", barchasi)
+
+
+
+# s = input("1 gapni kirting  ").lower().split()
+
+# d =input("2 gapni kirting  ").lower().split()
+
+# a =set(s)
+# b =set(d)
+
+# yuq_suzlar = a.symmetric_difference(b)
+
+# print(sorted(yuq_suzlar))
+
+s = input("gap kirting  ").lower()
+
+# b = {"a","e","u", "i","o"}
+
+
+# a= set(s)
+
+
+# aa= a.intersection(b)
+
+# iu =b.difference(aa)
+
+# print("gapda uchraga unlilar soni", len(aa))
+# print("gapda uchragan unlilar",sorted( aa))
+# print("gapda ishlatilmagan unlilar", sorted(iu))
+
+# royxat = [3, 1, 3, 2, 1]
+
+# korilgan = set()
+# natija = []
+
+# for son in royxat:
+#     if son not in korilgan:
+#         korilgan.add(son)
+#         natija.append(son)
+
+# print(natija)  
+
+# a ={"ism": "komron", "familya": "pardayev", "yosh": "17da", "shahar": "toshkent",}
+
+# while True:
+#     s = int(input("1 ism  \n2. familiya \n3. yoshi \n4. shahar  \n"))
+    
+#     if s == 1:
+#         print(f"uning ismi  {a['ism']}")
+
+#     elif s ==2:
+#         print(f"uning familyasi   {a['familya']}")
+
+#     elif s==3:
+#         print(f"gning yoshi  {a['yosh']}")
+
+#     elif s==4:
+#         print(f"uning qaysi shaharda turoshi  {a['shahar']}")
+    
+#     else:
+#         print("xato")
+        
+# me ={"somsa ": 9000, "osh ": 35000, "lagmon": 30000,}
+# s = 0 
+# ad = int(input("nechta toam zakaz qilasiz  "))
+
+# for d in range(ad):
+    
+#     a =int(input("nima yeysiz,\n .  1 somsa\n2. osh\n3. lag'mon,  \n qaysini tanlaysiz"))
+    
+#     if a == 1:
+#         print(f"sizni ovqatingiz {me['somsa ']}")
+#         s +=me['somsa ']
+#     elif a == 2:
+#         print(f"sizning ovqatingiz  {me ['osh ']}",)
+#         s+=me['osh ']
+#     elif a == 3:
+#         print(f"sizning ovqatingiz {me['lagmon']}")
+#         a+=me['lagmon']
+#     else:
+#         print(me.get(a, "topilmadi unqa toam yuq"))
+
+# print(f"jami suma {s}")

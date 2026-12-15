@@ -1,26 +1,10 @@
-n = int(input("nechta son kirtasiz  "))
+me = {"osh": 35000, 
+      "somsa": 9000,
+       "choy": 4000,
+        "salat": 5000, 
+        "moshkichiri": 45000, }
 
-a = []
 
-for i in range(n):
-    son =int(input(f"{i + 1} soni kirting  "))
-    a.append(son)
-
-if len(a) != len(set(a)):
-    print(" ha bor")
-
-    tak = set()
-    tek = set()
-    for son in a:
-        if son in tek:
-            tak.add(son)
-
-        else:
-            tek.add(son)
-
-    print(tak)
-    
-            
-            
-else:
-    print("takrollangan son yuq")
+for nomi, narxi in me.items():
+    print(nomi)
+    print(narxi)

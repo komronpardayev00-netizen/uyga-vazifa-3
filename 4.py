@@ -1,15 +1,12 @@
-s = input("gap kirting  ").lower()
+matin = "salom dunyo"
 
-b = {"a","e","u", "i","o"}
+a ={}
 
+for h in matin:
+    if h in a:
+        a[h]+=1
 
-a= set(s)
+    else:
+        a[h]=1
 
-
-aa= a.intersection(b)
-
-iu =b.difference(aa)
-
-print("gapda uchraga unlilar soni", len(aa))
-print("gapda uchragan unlilar",sorted( aa))
-print("gapda ishlatilmagan unlilar", sorted(iu))
+print(a)
