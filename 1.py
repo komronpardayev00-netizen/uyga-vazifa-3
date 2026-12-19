@@ -1,10 +1,11 @@
-me = {"osh": 35000, 
-      "somsa": 9000,
-       "choy": 4000,
-        "salat": 5000, 
-        "moshkichiri": 45000, }
+def a(m,  h):
+    s = 0
+    for i in m :
+        if i ==h:
+            s +=1
 
+    return s
 
-for nomi, narxi in me.items():
-    print(nomi)
-    print(narxi)
+f = input()
+d = input()
+print(a(f, d))

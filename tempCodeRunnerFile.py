@@ -1,10 +1,10 @@
-matin = "salom dunyo"
-
-a ={}
-
-for h in matin:
-    if h in a:
-        a[h]+=1
-
+def a(a):
+    if a >= 0 and a<=12:
+        return "bola"
+    elif a >=13 and a<=17:
+        return "usmir"
     else:
-        a[h]=1
+        return "katta "
+
+
+print(a(12))

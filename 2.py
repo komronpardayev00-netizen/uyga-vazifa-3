@@ -1,5 +1,6 @@
-meva = {"uzum": 12, "olma": 3, "lavlagi": 0}
+def i(a):
+    if a == 1:
+        return 1
+    return a + i(a - 1)
 
-for  nomi, qoldiq in meva.items():
-    if qoldiq == 0:
-        print(nomi,qoldiq)
+print(i(100))
