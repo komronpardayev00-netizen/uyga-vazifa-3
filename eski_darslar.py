@@ -432,3 +432,79 @@
 #         return b
 
 # print(ka(a= int(input("sss")), b =int(input("bb"))))
+
+def i(a):
+#     if a == 1:
+#         return 1
+#     return a + i(a - 1)
+
+# print(i(100))
+
+def a(m,  h):
+#     s = 0
+#     for i in m :
+#         if i ==h:
+#             s +=1
+
+#     return s
+
+# f = input()
+# d = input()
+# print(a(f, d))
+
+def d(a, n ):
+#     if n == 0:
+#         return 1
+#     return a * d(a,n-1)
+
+# print(d(2, 10))
+
+kitob = {
+#    "Malika": "933",
+#     "Vali": "99",
+#     "Sardor": "997",
+#     "Aziza": "99894",
+#      "Ali": "9989"
+# }
+
+# natija = sorted(kitob.items(), key=lambda p: len(p[0]))
+
+# print(natija)
+
+def p(soz :str):
+#     return soz == soz[::-1]
+
+# a =input("kirit")
+# if p(a):
+#     print("palidrom")
+
+# else:
+#     print("yuq")
+ 
+# a = range( 1, 11)
+
+# s = list(map(lambda x: x * x,a))
+
+# print(s)
+# a = ["salom ", "dunyo"]
+
+# s = list(map(lambda x: x.upper(),a))
+
+# print(s)
+
+# a =[1,2,-1,3,4,-2]
+
+# s =list(filter(lambda x: x >= 0, a))
+
+# print(s)
+
+# a = ["olma", "tarvuz", "anor"]
+
+# s =list(filter(lambda x: len(x) >= 5, a))
+
+# print(s)
+
+# a = input("s")
+
+# s =sum(map( int, a.split()))
+# print(set)

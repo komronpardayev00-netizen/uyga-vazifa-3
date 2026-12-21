@@ -1,10 +1,6 @@
-def p(soz :str):
-    return soz == soz[::-1]
+a = ["olma", "tarvuz", "nok"] 
 
-a =input("kirit")
-if p(a):
-    print("palidrom")
+s =list(filter(lambda x: len(x) >=5, a))
 
-else:
-    print("yuq")
-    
+
+print(s)

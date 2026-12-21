@@ -1,11 +1,13 @@
-kitob = {
-   "Malika": "933",
-    "Vali": "99",
-    "Sardor": "997",
-    "Aziza": "99894",
-     "Ali": "9989"
-}
+from functools import reduce
 
-natija = sorted(kitob.items(), key=lambda p: len(p[0]))
+mahsulot={
+    "Teefon": 200000,
+    "Sichqoncha": 50000,
+    "Klaviatura": 80000,
+    "Monitor": 150000,
+    "Quloqchin": 60000
+ }
+
+natija = reduce(lambda summa, x: x , list(filter(lambda x : x < 100000, mahsulot.values())), 0)
 
 print(natija)

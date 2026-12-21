@@ -1,11 +1,12 @@
-def a(m,  h):
-    s = 0
-    for i in m :
-        if i ==h:
-            s +=1
+import math
 
-    return s
+def qollash(ls, f):
+    new = []
+    for i in ls:
+        new.append(f(i))
+    return new
 
-f = input()
-d = input()
-print(a(f, d))
+
+f = abs
+s = [-2,3]
+print(qollash(s, f))
