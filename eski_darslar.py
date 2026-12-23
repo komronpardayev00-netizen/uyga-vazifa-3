@@ -508,3 +508,68 @@ def p(soz :str):
 
 # s =sum(map( int, a.split()))
 # print(set)
+
+from functools import reduce
+
+# mahsulot={
+#     "Teefon": 200000,
+#     "Sichqoncha": 50000,
+#     "Klaviatura": 80000,
+#     "Monitor": 150000,
+#     "Quloqchin": 60000
+#  }
+
+# natija = reduce(lambda summa, x: x , list(filter(lambda x : x < 100000, mahsulot.values())), 0)
+
+# print(natija)
+amal= {
+#     "+": lambda a, b: a +b,
+#     "-": lambda a, b: a-b,
+#     "*": lambda a, b: a*b,
+#     "/": lambda a,b: a/b    
+
+# }
+
+# a =int(input("a = "))
+# s =input("amalni kirting: ")
+# b =int(input("b = "))
+
+# if s == "/" and a==0 and b==0:
+
+#     print("0 ga bulinish mukin mas")
+
+
+# elif s in amal:
+#     print("natija ", amal[s] (a, b))
+
+# else:
+#     print("bunday amal yuq")
+
+from  functools import reduce
+
+# a = ["men ", "python ", "urganyapman"]
+
+# s = reduce(lambda x, j: x + j, a)
+
+# print(s)
+
+
+a = ["olma", "tarvuz", "nok"] 
+
+# s =list(filter(lambda x: len(x) >=5, a))
+
+
+# print(s)
+
+import math
+
+# def qollash(ls, f):
+#     new = []
+#     for i in ls:
+#         new.append(f(i))
+#     return new
+
+
+# f = abs
+# s = [-2,3]
+# print(qollash(s, f))

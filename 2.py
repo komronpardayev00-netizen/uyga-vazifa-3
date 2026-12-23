@@ -1,22 +1,28 @@
-amal= {
-    "+": lambda a, b: a +b,
-    "-": lambda a, b: a-b,
-    "*": lambda a, b: a*b,
-    "/": lambda a,b: a/b    
+try:
+    a=int(input("a  :"))
+    amal=input("amal kriting")
+    b=int(input("b :"))
+ 
+    while True:
 
-}
+        if amal=="+":
+            print(a+b)
+            break
+        elif amal=="-":
+            print(a-b)
+            break
+        elif amal=="*":
+            print(a*b)
+            break
+        elif amal=="/":
+            print(a/b)
+            break
 
-a =int(input("a = "))
-s =input("amalni kirting: ")
-b =int(input("b = "))
-
-if s == "/" and a==0 and b==0:
-
-    print("0 ga bulinish mukin mas")
-
-
-elif s in amal:
-    print("natija ", amal[s] (a, b))
-
+except ValueError:
+    print("Faqat son qabul qiladi !!!")
+except ZeroDivisionError:
+    print("o ga bolib bolmaydi :")
 else:
-    print("bunday amal yuq")
+    print("Natija :")
+finally:
+    print()
