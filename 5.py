@@ -1,13 +1,11 @@
-from functools import reduce
+mahsu = {
+    "olma": 25000,
+    "banan": 30000,
+    "tel":   210000,
+    
+}
 
-mahsulot={
-    "Teefon": 200000,
-    "Sichqoncha": 50000,
-    "Klaviatura": 80000,
-    "Monitor": 150000,
-    "Quloqchin": 60000
- }
+arzonlar = filter(lambda narx: narx < 100000, mahsu.values())
+jami = sum(arzonlar)
 
-natija = reduce(lambda summa, x: x , list(filter(lambda x : x < 100000, mahsulot.values())), 0)
-
-print(natija)
+print( jami)
