@@ -1,6 +1,6 @@
-a = ["olma", "tarvuz", "nok"] 
+from functools import reduse
 
-s =list(filter(lambda x: len(x) >=5, a))
+soz=["olma", "banan", "shaftoli"]
 
-
-print(s)
+eng = reduse(lambda a, x: a if len(a) >= len(x) else b, soz)
+print(eng)
